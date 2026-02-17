@@ -93,7 +93,7 @@ Exact next command(s):
 2. `python scripts/download_commons_with_manifest.py inputs/commons_urls.txt --manifest inputs/manifest.csv`
 
 ## Update - 2026-02-17 (Default Wikimedia User-Agent)
-- Set downloader default User-Agent to `STEADI Team (TJUH Research): jhd012@students.jefferson.edu`.
+- Set downloader default User-Agent to `STEADI Team (TJUH Research): steadi-team-contact@example.org`.
 - Updated README command examples to use this same User-Agent string.
 
 Exact next command(s):
@@ -224,4 +224,19 @@ Exact next command(s):
 1. `git status --short`
 2. `git add .gitignore docs/project_status.md docs/decisions.md docs/handoff.md`
 3. `git commit -m "Harden gitignore for first GitHub push"`
+4. `git push`
+
+## Update - 2026-02-17 (PII Redaction for Public Push)
+- Current branch/working state:
+- Branch: `main`
+- Working state: redacted personal email references in `README.md`, `scripts/download_commons_with_manifest.py`, `docs/project_status.md`, `docs/decisions.md`, and this handoff file; large unrelated generated-output modifications remain in working tree from prior runs.
+- Unresolved assumptions:
+- `steadi-team-contact@example.org` is a temporary placeholder and should be replaced with a project-owned contact if Wikimedia requests require a reachable address.
+- Team privacy requirement is focused on removing direct personal identifiers; institution names (`TJUH`, `Jefferson`) are currently retained.
+- No earlier pushed commits contain the redacted email string.
+
+Exact next command(s):
+1. `rg -n --hidden --glob '!.git' -e 'jhd012@students\\.jefferson\\.edu' -e '[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{2,}'`
+2. `git add README.md scripts/download_commons_with_manifest.py docs/project_status.md docs/decisions.md docs/handoff.md`
+3. `git commit -m "Redact personal contact identifiers before GitHub push"`
 4. `git push`

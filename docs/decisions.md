@@ -88,7 +88,7 @@
 - Date: 2026-02-17
 - Status: Accepted
 - Context: User requested a specific descriptive User-Agent for Commons API/download compliance.
-- Decision: Set default downloader User-Agent to `STEADI Team (TJUH Research): jhd012@students.jefferson.edu`.
+- Decision: Set default downloader User-Agent to `STEADI Team (TJUH Research): steadi-team-contact@example.org`.
 - Consequences: Runs work out-of-the-box with the requested contact identity, while still allowing override via `--user_agent` or `WIKIMEDIA_USER_AGENT`.
 
 ## ADR-0014 - Use os.path.relpath for manifest path fields in downloader
@@ -174,3 +174,10 @@
 - Context: First-time GitHub push prep exposed broad `*.png/*.jpg/*.jpeg` ignore rules that could suppress legitimate source/doc assets, while generated cache files were still noisy across runs.
 - Decision: Refactor `.gitignore` to use scoped image ignores (`inputs/images/` and generated output trees), add standard Python/tooling cache ignores, and ignore regenerated model/upload cache paths under outputs.
 - Consequences: Safer default tracking behavior for non-generated assets and less commit noise from reruns; previously tracked generated files remain tracked until explicitly removed with `git rm --cached`.
+
+## ADR-0026 - Repository defaults should avoid personal contact identifiers
+- Date: 2026-02-17
+- Status: Accepted
+- Context: Pre-push privacy review identified a personal email address embedded in README examples, script defaults, and historical docs.
+- Decision: Use a non-identifying placeholder contact in repository defaults/examples and require operators to override with project-owned contact values in local environment when needed.
+- Consequences: Lower risk of exposing personal identifiers in public repositories; production operators must consciously set real contact details outside committed defaults.

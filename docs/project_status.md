@@ -172,7 +172,7 @@ Next 3 tasks:
 ## 2026-02-17 - Default Wikimedia User-Agent Set to Study Contact
 What changed:
 - Updated `scripts/download_commons_with_manifest.py` default User-Agent to:
-  `STEADI Team (TJUH Research): jhd012@students.jefferson.edu`
+  `STEADI Team (TJUH Research): steadi-team-contact@example.org`
 - Updated README User-Agent command examples to use the same contact string.
 
 Pending blockers:
@@ -378,3 +378,20 @@ Next 3 tasks:
 1. Run `git status --short` and confirm only intended files are staged for commit.
 2. If desired, run a separate `git rm --cached ...` cleanup pass for previously tracked generated caches.
 3. Commit and push `.gitignore` and documentation updates with a first-push hygiene message.
+
+## 2026-02-17 - PII Redaction Pass for GitHub Push Safety
+What changed:
+- Replaced personal email references in `README.md` Wikimedia User-Agent examples with a non-identifying placeholder contact.
+- Updated downloader default User-Agent in `scripts/download_commons_with_manifest.py` to the same non-identifying placeholder.
+- Redacted matching personal email references in historical documentation entries (`docs/project_status.md`, `docs/decisions.md`, `docs/handoff.md`).
+- Performed repository-wide email-pattern scan to confirm no remaining personal email references in tracked files.
+
+Pending blockers:
+- Placeholder contact in User-Agent should be replaced with a shared project mailbox before production distribution.
+- This pass scanned for clear email-style PII; additional review may still be needed for names or institution identifiers if strict anonymization is required.
+- Existing commit history (if pushed earlier) is not rewritten by this change.
+
+Next 3 tasks:
+1. If available, set an official team contact in User-Agent docs and default config.
+2. Stage only intended privacy and gitignore updates before commit.
+3. Push and validate the remote repository for any remaining sensitive strings.

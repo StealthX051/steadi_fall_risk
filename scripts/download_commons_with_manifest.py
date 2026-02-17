@@ -23,7 +23,7 @@ import requests
 
 API_ENDPOINT = "https://commons.wikimedia.org/w/api.php"
 DEFAULT_WIKIMEDIA_USER_AGENT = (
-    "STEADI Team (TJUH Research): jhd012@students.jefferson.edu"
+    "STEADI Team (TJUH Research): steadi-team-contact@example.org"
 )
 
 REQUIRED_MANIFEST_COLUMNS = [

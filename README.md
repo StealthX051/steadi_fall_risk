@@ -102,14 +102,14 @@ Note:
 If Wikimedia returns 403, pass a descriptive User-Agent (with contact) as required by API etiquette:
 
 ```powershell
-$env:WIKIMEDIA_USER_AGENT="STEADI Team (TJUH Research): jhd012@students.jefferson.edu"
+$env:WIKIMEDIA_USER_AGENT="STEADI Team (TJUH Research): steadi-team-contact@example.org"
 python scripts/download_commons_with_manifest.py inputs/commons_urls.txt --manifest inputs/manifest.csv
 ```
 
 You can also pass it directly:
 
 ```powershell
-python scripts/download_commons_with_manifest.py inputs/commons_urls.txt --manifest inputs/manifest.csv --user_agent "STEADI Team (TJUH Research): jhd012@students.jefferson.edu"
+python scripts/download_commons_with_manifest.py inputs/commons_urls.txt --manifest inputs/manifest.csv --user_agent "STEADI Team (TJUH Research): steadi-team-contact@example.org"
 ```
 
 Downloader defaults for Wikimedia rate limits and reruns:
