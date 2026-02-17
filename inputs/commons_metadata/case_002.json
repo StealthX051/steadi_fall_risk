@@ -1,0 +1,114 @@
+{
+  "batchcomplete": "",
+  "query": {
+    "normalized": [
+      {
+        "from": "File:Living_Room_1_-_Flickr_-_GregTheBusker.jpg",
+        "to": "File:Living Room 1 - Flickr - GregTheBusker.jpg"
+      }
+    ],
+    "pages": {
+      "55628297": {
+        "pageid": 55628297,
+        "ns": 6,
+        "title": "File:Living Room 1 - Flickr - GregTheBusker.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Living_Room_1_-_Flickr_-_GregTheBusker.jpg",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Living_Room_1_-_Flickr_-_GregTheBusker.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=55628297",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2017-01-31 02:09:41",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Living Room 1 - Flickr - GregTheBusker",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "2009 in Seattle|September 2009 in Washington (state)|Living rooms in Washington (state)|Flickr images reviewed by FlickreviewR|Files with coordinates missing SDC location of creation|United States photographs taken on 2009-09-05|Photographs by Greg Schechter|Files uploaded by Josve05a (Greg Schechter)",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "GPSLatitude": {
+                "value": "47.616600",
+                "source": "commons-desc-page"
+              },
+              "GPSLongitude": {
+                "value": "-122.347204",
+                "source": "commons-desc-page"
+              },
+              "GPSMapDatum": {
+                "value": "WGS-84",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Living Room 1",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2009-09-05 15:13",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/gregthebusker/3891027000/\">Living Room 1</a>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/17004938@N00\">Greg Schechter</a> from San Francisco, USA",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY 2.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution 2.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by/2.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-2.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

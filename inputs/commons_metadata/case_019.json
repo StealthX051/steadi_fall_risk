@@ -1,0 +1,114 @@
+{
+  "batchcomplete": "",
+  "query": {
+    "normalized": [
+      {
+        "from": "File:Renaissance_Reno_-_June_2019_-_Stierch_09.jpg",
+        "to": "File:Renaissance Reno - June 2019 - Stierch 09.jpg"
+      }
+    ],
+    "pages": {
+      "79773116": {
+        "pageid": 79773116,
+        "ns": 6,
+        "title": "File:Renaissance Reno - June 2019 - Stierch 09.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Renaissance_Reno_-_June_2019_-_Stierch_09.jpg",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Renaissance_Reno_-_June_2019_-_Stierch_09.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=79773116",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2019-06-18 04:48:07",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Renaissance Reno - June 2019 - Stierch 09",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "2019 in Reno, Nevada|June 2019 in Nevada|Self-published work|Bathrooms in Nevada|Photos by Sarah Stierch|Files with coordinates missing SDC location of creation|United States photographs taken on 2019-06-14|Hotel bathrooms in the United States|Hotel rooms at the Renaissance Reno",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "GPSLatitude": {
+                "value": "39.525550",
+                "source": "commons-desc-page"
+              },
+              "GPSLongitude": {
+                "value": "-119.810408",
+                "source": "commons-desc-page"
+              },
+              "GPSMapDatum": {
+                "value": "WGS-84",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Bathroom in hotel room at the Renaissance Reno in Reno, Nevada",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "Taken on 14 June 2019, 11:51:14",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Missvain\" title=\"User:Missvain\">Missvain</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

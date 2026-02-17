@@ -1,0 +1,54 @@
+{
+  "analysis_model": "gemini-3-flash-preview",
+  "attempts": {
+    "image": [
+      {
+        "attempt": 1,
+        "status": "success",
+        "step": "image",
+        "timestamp": "2026-02-17T04:53:27.738373+00:00"
+      }
+    ],
+    "instructions": [],
+    "text": [
+      {
+        "attempt": 1,
+        "status": "success",
+        "step": "text",
+        "timestamp": "2026-02-17T04:53:16.326195+00:00"
+      }
+    ]
+  },
+  "cache": {
+    "image": {
+      "key": "5826ffba43608431d7b63d54d59043d1b8275fcecc7573970fd616d299bc6cd6",
+      "status": "disabled"
+    },
+    "instructions": {
+      "status": "not_applicable"
+    },
+    "text": {
+      "key": "4db3df976d15e16f1783c9d2331ca65d47e29f4146d31575573a5f9524941c0d",
+      "status": "disabled"
+    }
+  },
+  "case_id": "case_002",
+  "completed_at": "2026-02-17T04:53:37.705570+00:00",
+  "condition": "baseline",
+  "grounding_pdf_count": 0,
+  "grounding_pdf_refs": [],
+  "grounding_rows_used": 0,
+  "image_edit_instructions": "** Remove the black electrical cord trailing across the carpet. Move the coffee table approximately 6-10 inches further away from the long sofa. Add a tall, modern floor lamp in the corner to the right of the sofa, near the sliding door, to brighten the entire seating area.",
+  "image_edit_instructions_nonempty": true,
+  "image_edit_instructions_source": "extracted_or_synthesized",
+  "image_model": "gemini-2.5-flash-image",
+  "image_visual_delta_score": 0.35038700810185186,
+  "input_image": "D:\\Projects\\fall_risk\\inputs\\images\\case_002__Living_Room_1_-_Flickr_-_GregTheBusker.jpg",
+  "min_visual_delta": 0.005,
+  "model_cache_enabled": false,
+  "prompt_hash_sha256": "0dce90032028c39c7d2b590703b62850d964640ac48d924ccdbf23ce12825eb6",
+  "retry_max": 20,
+  "started_at": "2026-02-17T04:53:16.323195+00:00",
+  "status": "success",
+  "temperature": 0.15
+}

@@ -1,0 +1,11 @@
+# Manuscript-Ready Methods Text
+
+## Methods Paragraph
+Design and data sources. We conducted a formative, blinded, paired comparison of outputs generated from 20 publicly licensed lived-in home interior images. Images containing people or identifying information were excluded, and image provenance and licensing were recorded in a manifest (source URL, author, license terms, access date).
+
+Package ablation conditions. We compared a non-optimized baseline prompt with an enhanced multimodal pipeline (Steadi). The enhanced pipeline comprised a structured XML system prompt specifying fall-prevention task structure and constraints, in-context grounding using CDC STEADI patient and caregiver materials (retrieved June 17, 2024), and low-temperature generation (0.15). Both conditions generated (1) text recommendations and (2) a visualization by editing the original image using an image-generation endpoint (for example, gemini-2.5-flash-image), with identical model endpoints, temperature, and safety filters when feasible.
+
+Expert evaluation. A licensed Doctor of Physical Therapy completed a blinded A/B comparison per image, rating text recommendations for overall clinical usefulness (A/B/Tie) and unsafe or inappropriate content (yes/no per output). Visualizations were rated for fidelity to the described modifications (yes/no per output) and for hazard-introducing or clinically implausible edits (yes/no per output). Rater-facing text was standardized using a consistent template to reduce formatting cues. Analyses were descriptive, reporting preference rates and safety and fidelity outcomes with uncertainty intervals.
+
+## What We Are Ablating
+This study uses a package ablation to compare a non-optimized baseline prompt with the complete engineered Steadi pipeline. The enhanced package includes a structured XML prompt defining task steps and constraints, in-context grounding with STEADI materials, and a multimodal workflow that produces both fall-prevention recommendations and edited image visualizations. By holding model endpoints and generation parameters constant when feasible and evaluating outputs via blinded A/B expert review, the ablation tests whether the engineered pipeline package meaningfully improves clinical usefulness and reduces unsafe or implausible outputs.

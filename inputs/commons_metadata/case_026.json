@@ -1,0 +1,101 @@
+{
+  "batchcomplete": "",
+  "query": {
+    "normalized": [
+      {
+        "from": "File:Home_Kitchen,_136_Libby_Lane_on_Lake_Martin,_AL.jpg",
+        "to": "File:Home Kitchen, 136 Libby Lane on Lake Martin, AL.jpg"
+      }
+    ],
+    "pages": {
+      "144898375": {
+        "pageid": 144898375,
+        "ns": 6,
+        "title": "File:Home Kitchen, 136 Libby Lane on Lake Martin, AL.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Home_Kitchen%2C_136_Libby_Lane_on_Lake_Martin%2C_AL.jpg",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Home_Kitchen,_136_Libby_Lane_on_Lake_Martin,_AL.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=144898375",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2024-02-02 00:30:10",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Home Kitchen, 136 Libby Lane on Lake Martin, AL",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Rooms in Alabama|Flickr images reviewed by FlickreviewR 2|Home kitchens in the 2010s|Home kitchens in the United States|Black kitchen appliances|Stain-grade kitchen cabinets|Crown molding on kitchen cabinets|Kitchen wall cabinets, not reaching the ceiling",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Home kitchen, Alabama, USA",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2013-11-06 16:17:04",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.flickr.com/photos/lakemartinvoice/10856753213/\">https://www.flickr.com/photos/lakemartinvoice/10856753213/</a>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "John Coley",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY 2.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution 2.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by/2.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-2.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

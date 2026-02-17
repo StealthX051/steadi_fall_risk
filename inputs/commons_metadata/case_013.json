@@ -1,0 +1,101 @@
+{
+  "batchcomplete": "",
+  "query": {
+    "normalized": [
+      {
+        "from": "File:Prefab_Gabalfa_-_Schlafzimmer.jpg",
+        "to": "File:Prefab Gabalfa - Schlafzimmer.jpg"
+      }
+    ],
+    "pages": {
+      "16662641": {
+        "pageid": 16662641,
+        "ns": 6,
+        "title": "File:Prefab Gabalfa - Schlafzimmer.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/3/33/Prefab_Gabalfa_-_Schlafzimmer.jpg",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Prefab_Gabalfa_-_Schlafzimmer.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=16662641",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2011-09-24 06:10:29",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Prefab Gabalfa - Schlafzimmer",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "GFDL|Taken with Panasonic Lumix DMC-FZ30|CC-BY-SA-3.0,2.5,2.0,1.0|License migration redundant|Self-published work|Bedrooms in Wales|Bedrooms in museums in the United Kingdom|Prefab (Gabalfa, Cardiff)|AIROH houses",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "St.Fagans National History Museum ( Cardiff ). Prefabricated aluminium bungalow ( 1948 ) - bedroom.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2011-07-27",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "Wolfgang Sauber",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 3.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 3.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/3.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-3.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

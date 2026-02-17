@@ -1,0 +1,56 @@
+{
+  "analysis_model": "gemini-3-flash-preview",
+  "attempts": {
+    "image": [
+      {
+        "attempt": 1,
+        "status": "success",
+        "step": "image",
+        "timestamp": "2026-02-17T06:00:41.085740+00:00"
+      }
+    ],
+    "instructions": [],
+    "text": [
+      {
+        "attempt": 1,
+        "status": "success",
+        "step": "text",
+        "timestamp": "2026-02-17T06:00:29.447970+00:00"
+      }
+    ]
+  },
+  "cache": {
+    "image": {
+      "key": "bfe26f18cff45b7c530078fb0695c005afa17372c1a0c2dd28c504f876e5f8fb",
+      "path": "outputs_full_2026-02-17\\_model_cache\\image\\bfe26f18cff45b7c530078fb0695c005afa17372c1a0c2dd28c504f876e5f8fb.png",
+      "status": "miss_stored"
+    },
+    "instructions": {
+      "status": "not_applicable"
+    },
+    "text": {
+      "key": "84328df2ae376fc099991fcb596610e7a5904dd0577a229ae8e52a2ad00022ba",
+      "path": "outputs_full_2026-02-17\\_model_cache\\analysis\\84328df2ae376fc099991fcb596610e7a5904dd0577a229ae8e52a2ad00022ba.txt",
+      "status": "miss_stored"
+    }
+  },
+  "case_id": "case_015",
+  "completed_at": "2026-02-17T06:00:50.473141+00:00",
+  "condition": "baseline",
+  "grounding_pdf_count": 0,
+  "grounding_pdf_refs": [],
+  "grounding_rows_used": 0,
+  "image_edit_instructions": "Remove the white valet stand from the area near the window. Add a small, simple bedside table to the left of the bed with a large-based lamp on top. Place a small, glowing motion-sensor nightlight in the electrical outlet visible on the lower right wall.",
+  "image_edit_instructions_nonempty": true,
+  "image_edit_instructions_source": "extracted_or_synthesized",
+  "image_model": "gemini-2.5-flash-image",
+  "image_visual_delta_score": 0.1007868517310545,
+  "input_image": "D:\\Projects\\fall_risk\\inputs\\images\\case_015__The_Bedroom__284522955767_29.jpg",
+  "min_visual_delta": 0.005,
+  "model_cache_enabled": true,
+  "prompt_hash_sha256": "0dce90032028c39c7d2b590703b62850d964640ac48d924ccdbf23ce12825eb6",
+  "retry_max": 20,
+  "started_at": "2026-02-17T06:00:29.445418+00:00",
+  "status": "success",
+  "temperature": 0.15
+}

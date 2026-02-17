@@ -1,0 +1,56 @@
+{
+  "analysis_model": "gemini-3-flash-preview",
+  "attempts": {
+    "image": [
+      {
+        "attempt": 1,
+        "status": "success",
+        "step": "image",
+        "timestamp": "2026-02-17T05:47:59.649741+00:00"
+      }
+    ],
+    "instructions": [],
+    "text": [
+      {
+        "attempt": 1,
+        "status": "success",
+        "step": "text",
+        "timestamp": "2026-02-17T05:47:51.100449+00:00"
+      }
+    ]
+  },
+  "cache": {
+    "image": {
+      "key": "7b9522d22ac0f03a1ee27a1948f078b83e31a91677a3eaf4802748474a3def54",
+      "path": "outputs_full_2026-02-17\\_model_cache\\image\\7b9522d22ac0f03a1ee27a1948f078b83e31a91677a3eaf4802748474a3def54.png",
+      "status": "miss_stored"
+    },
+    "instructions": {
+      "status": "not_applicable"
+    },
+    "text": {
+      "key": "a3fdc14f042d354e2fea9fe27096c66c1a6719f2b24335e4e4953b829b9324ed",
+      "path": "outputs_full_2026-02-17\\_model_cache\\analysis\\a3fdc14f042d354e2fea9fe27096c66c1a6719f2b24335e4e4953b829b9324ed.txt",
+      "status": "miss_stored"
+    }
+  },
+  "case_id": "case_001",
+  "completed_at": "2026-02-17T05:48:10.452625+00:00",
+  "condition": "baseline",
+  "grounding_pdf_count": 0,
+  "grounding_pdf_refs": [],
+  "grounding_rows_used": 0,
+  "image_edit_instructions": "Remove all loose white and black electrical cords from the floor and table tops. Remove the shoes from the corner. Replace the low, green reclined chair with a sturdy, upright armchair that has high armrests. Add a bright desk lamp to the main table to improve overall room lighting.",
+  "image_edit_instructions_nonempty": true,
+  "image_edit_instructions_source": "extracted_or_synthesized",
+  "image_model": "gemini-2.5-flash-image",
+  "image_visual_delta_score": 0.20926289549910873,
+  "input_image": "D:\\Projects\\fall_risk\\inputs\\images\\case_001__Modern_Living_Room.jpg",
+  "min_visual_delta": 0.005,
+  "model_cache_enabled": true,
+  "prompt_hash_sha256": "0dce90032028c39c7d2b590703b62850d964640ac48d924ccdbf23ce12825eb6",
+  "retry_max": 20,
+  "started_at": "2026-02-17T05:47:51.086268+00:00",
+  "status": "success",
+  "temperature": 0.15
+}

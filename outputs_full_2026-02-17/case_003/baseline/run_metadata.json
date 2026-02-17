@@ -1,0 +1,56 @@
+{
+  "analysis_model": "gemini-3-flash-preview",
+  "attempts": {
+    "image": [
+      {
+        "attempt": 1,
+        "status": "success",
+        "step": "image",
+        "timestamp": "2026-02-17T05:49:47.516466+00:00"
+      }
+    ],
+    "instructions": [],
+    "text": [
+      {
+        "attempt": 1,
+        "status": "success",
+        "step": "text",
+        "timestamp": "2026-02-17T05:49:34.538695+00:00"
+      }
+    ]
+  },
+  "cache": {
+    "image": {
+      "key": "fde162ee8af657d63f839399d9e62c972771b4ee1953df4e2fe8b4e6fc683c70",
+      "path": "outputs_full_2026-02-17\\_model_cache\\image\\fde162ee8af657d63f839399d9e62c972771b4ee1953df4e2fe8b4e6fc683c70.png",
+      "status": "miss_stored"
+    },
+    "instructions": {
+      "status": "not_applicable"
+    },
+    "text": {
+      "key": "b7479567aa20722df9c794e22127ff80257bbf02b5a425d5225e78574d4dc718",
+      "path": "outputs_full_2026-02-17\\_model_cache\\analysis\\b7479567aa20722df9c794e22127ff80257bbf02b5a425d5225e78574d4dc718.txt",
+      "status": "miss_stored"
+    }
+  },
+  "case_id": "case_003",
+  "completed_at": "2026-02-17T05:50:01.283324+00:00",
+  "condition": "baseline",
+  "grounding_pdf_count": 0,
+  "grounding_pdf_refs": [],
+  "grounding_rows_used": 0,
+  "image_edit_instructions": "Remove the striped ottoman from the center of the room. Remove the small figurines, the red basket, and the white decorations from the floor around the base of the Christmas tree. Remove the holiday cards and small figurines from the floor and hearth area in front of the fireplace.",
+  "image_edit_instructions_nonempty": true,
+  "image_edit_instructions_source": "extracted_or_synthesized",
+  "image_model": "gemini-2.5-flash-image",
+  "image_visual_delta_score": 0.2710193272971322,
+  "input_image": "D:\\Projects\\fall_risk\\inputs\\images\\case_003__Living_room_in_Winnipeg.jpg",
+  "min_visual_delta": 0.005,
+  "model_cache_enabled": true,
+  "prompt_hash_sha256": "0dce90032028c39c7d2b590703b62850d964640ac48d924ccdbf23ce12825eb6",
+  "retry_max": 20,
+  "started_at": "2026-02-17T05:49:34.531154+00:00",
+  "status": "success",
+  "temperature": 0.15
+}

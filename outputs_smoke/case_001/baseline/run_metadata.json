@@ -1,0 +1,54 @@
+{
+  "analysis_model": "gemini-3-flash-preview",
+  "attempts": {
+    "image": [
+      {
+        "attempt": 1,
+        "status": "success",
+        "step": "image",
+        "timestamp": "2026-02-17T04:52:31.111803+00:00"
+      }
+    ],
+    "instructions": [],
+    "text": [
+      {
+        "attempt": 1,
+        "status": "success",
+        "step": "text",
+        "timestamp": "2026-02-17T04:52:20.463966+00:00"
+      }
+    ]
+  },
+  "cache": {
+    "image": {
+      "key": "85367673a739ce7cea2a525c91c200a3d5903147df3c8c5e4bf71fc2714632b1",
+      "status": "disabled"
+    },
+    "instructions": {
+      "status": "not_applicable"
+    },
+    "text": {
+      "key": "a3fdc14f042d354e2fea9fe27096c66c1a6719f2b24335e4e4953b829b9324ed",
+      "status": "disabled"
+    }
+  },
+  "case_id": "case_001",
+  "completed_at": "2026-02-17T04:52:42.023834+00:00",
+  "condition": "baseline",
+  "grounding_pdf_count": 0,
+  "grounding_pdf_refs": [],
+  "grounding_rows_used": 0,
+  "image_edit_instructions": "Remove the tangled black and white cords from the floor and the shoes from the corner. Add a bright desk lamp to the right side of the large desk. Position the chair so it is tucked neatly under the desk. Bundle any remaining necessary cords and show them secured neatly along the base of the wall.",
+  "image_edit_instructions_nonempty": true,
+  "image_edit_instructions_source": "extracted_or_synthesized",
+  "image_model": "gemini-2.5-flash-image",
+  "image_visual_delta_score": 0.1286418420351095,
+  "input_image": "D:\\Projects\\fall_risk\\inputs\\images\\case_001__Modern_Living_Room.jpg",
+  "min_visual_delta": 0.005,
+  "model_cache_enabled": false,
+  "prompt_hash_sha256": "0dce90032028c39c7d2b590703b62850d964640ac48d924ccdbf23ce12825eb6",
+  "retry_max": 20,
+  "started_at": "2026-02-17T04:52:20.459378+00:00",
+  "status": "success",
+  "temperature": 0.15
+}

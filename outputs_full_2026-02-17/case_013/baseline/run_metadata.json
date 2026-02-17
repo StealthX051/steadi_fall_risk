@@ -1,0 +1,56 @@
+{
+  "analysis_model": "gemini-3-flash-preview",
+  "attempts": {
+    "image": [
+      {
+        "attempt": 1,
+        "status": "success",
+        "step": "image",
+        "timestamp": "2026-02-17T05:58:59.111124+00:00"
+      }
+    ],
+    "instructions": [],
+    "text": [
+      {
+        "attempt": 1,
+        "status": "success",
+        "step": "text",
+        "timestamp": "2026-02-17T05:58:47.909982+00:00"
+      }
+    ]
+  },
+  "cache": {
+    "image": {
+      "key": "779c15b7eb03763d5670e86bba07297475f2df299925e2b9a7feafa2766cd7cc",
+      "path": "outputs_full_2026-02-17\\_model_cache\\image\\779c15b7eb03763d5670e86bba07297475f2df299925e2b9a7feafa2766cd7cc.png",
+      "status": "miss_stored"
+    },
+    "instructions": {
+      "status": "not_applicable"
+    },
+    "text": {
+      "key": "c10132cfffc365d97483bba603170cd03aa318a31253679024cdbf7ea1f7ad35",
+      "path": "outputs_full_2026-02-17\\_model_cache\\analysis\\c10132cfffc365d97483bba603170cd03aa318a31253679024cdbf7ea1f7ad35.txt",
+      "status": "miss_stored"
+    }
+  },
+  "case_id": "case_013",
+  "completed_at": "2026-02-17T05:59:07.335313+00:00",
+  "condition": "baseline",
+  "grounding_pdf_count": 0,
+  "grounding_pdf_refs": [],
+  "grounding_rows_used": 0,
+  "image_edit_instructions": "Remove the patterned area rug from the floor to show a clear walking path. Add a small bedside table with a lamp on the left side of the bed. Remove the hat and bag from the bed and the pink cloth from the chair to demonstrate a clutter-free environment.",
+  "image_edit_instructions_nonempty": true,
+  "image_edit_instructions_source": "extracted_or_synthesized",
+  "image_model": "gemini-2.5-flash-image",
+  "image_visual_delta_score": 0.16644138799649533,
+  "input_image": "D:\\Projects\\fall_risk\\inputs\\images\\case_013__Prefab_Gabalfa_-_Schlafzimmer.jpg",
+  "min_visual_delta": 0.005,
+  "model_cache_enabled": true,
+  "prompt_hash_sha256": "0dce90032028c39c7d2b590703b62850d964640ac48d924ccdbf23ce12825eb6",
+  "retry_max": 20,
+  "started_at": "2026-02-17T05:58:47.907980+00:00",
+  "status": "success",
+  "temperature": 0.15
+}

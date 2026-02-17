@@ -1,0 +1,175 @@
+{
+  "analysis_model": "gemini-3-flash-preview",
+  "attempts": {
+    "image": [
+      {
+        "attempt": 1,
+        "status": "success",
+        "step": "image",
+        "timestamp": "2026-02-17T04:54:14.769299+00:00"
+      }
+    ],
+    "instructions": [
+      {
+        "attempt": 1,
+        "status": "success",
+        "step": "instructions",
+        "timestamp": "2026-02-17T04:53:55.886450+00:00"
+      }
+    ],
+    "text": [
+      {
+        "attempt": 1,
+        "status": "success",
+        "step": "text",
+        "timestamp": "2026-02-17T04:53:37.711570+00:00"
+      }
+    ]
+  },
+  "cache": {
+    "image": {
+      "key": "78a86bbc01ff5cb45e6f9ce30b824d3e5054a37c5a18cb21f4876d607e8d6818",
+      "status": "disabled"
+    },
+    "instructions": {
+      "key": "5be64ccb54a8154f2fae010fa6cec845477505f109525ea562ea218ace99b4c9",
+      "status": "disabled"
+    },
+    "text": {
+      "key": "ee394384a0623b6d48dc716879e14407c87b16c3731a239d38e3d6f5ce04625e",
+      "status": "disabled"
+    }
+  },
+  "case_id": "case_002",
+  "completed_at": "2026-02-17T04:54:23.671518+00:00",
+  "condition": "enhanced",
+  "grounding_pdf_count": 16,
+  "grounding_pdf_refs": [
+    {
+      "cached": "True",
+      "file_name": "files/z91iayhw315w",
+      "file_uri": "https://generativelanguage.googleapis.com/v1beta/files/z91iayhw315w",
+      "path": "grounding\\pdfs\\caregiver-brochure-final-customizable-508.pdf",
+      "sha256": "12f9b0ab54d344474d04db7f796891b9d755abce1e6b8464f3365db03563c8b4"
+    },
+    {
+      "cached": "True",
+      "file_name": "files/ku5b7003w9oz",
+      "file_uri": "https://generativelanguage.googleapis.com/v1beta/files/ku5b7003w9oz",
+      "path": "grounding\\pdfs\\CDC-MyMobilityTool.pdf",
+      "sha256": "5acbf651276c180796d1839227f3fa46772bc90b7386f6ef2543d2a8ac2b9380"
+    },
+    {
+      "cached": "True",
+      "file_name": "files/sjfcew8nbs7v",
+      "file_uri": "https://generativelanguage.googleapis.com/v1beta/files/sjfcew8nbs7v",
+      "path": "grounding\\pdfs\\checkforsafety-brochure-final-customizable-508.pdf",
+      "sha256": "548669db1b04f34dd2c9f94c7014ae3396d97cd0248328fec8fbdcfdf2bd2679"
+    },
+    {
+      "cached": "True",
+      "file_name": "files/2k7wky20qqj2",
+      "file_uri": "https://generativelanguage.googleapis.com/v1beta/files/2k7wky20qqj2",
+      "path": "grounding\\pdfs\\Medicine-Fact-Sheet.pdf",
+      "sha256": "f23acae30db27905bb6bd161763ed3118159529df56dd1429c19aa370cb15935"
+    },
+    {
+      "cached": "True",
+      "file_name": "files/fzznd6e4oigt",
+      "file_uri": "https://generativelanguage.googleapis.com/v1beta/files/fzznd6e4oigt",
+      "path": "grounding\\pdfs\\MyMedications-List.pdf",
+      "sha256": "0fa485ad90150e8401774ca1ca5de13c9fde6511eb23d31ae0e0e2d98c9fa655"
+    },
+    {
+      "cached": "True",
+      "file_name": "files/0jalp455zvcw",
+      "file_uri": "https://generativelanguage.googleapis.com/v1beta/files/0jalp455zvcw",
+      "path": "grounding\\pdfs\\Personal-Action-Plan.pdf",
+      "sha256": "592fcdc4657d1c6a73f7908db75ab52c2e31269a7fedc3f2ebe40f6cb473a29f"
+    },
+    {
+      "cached": "True",
+      "file_name": "files/tmmbmlir215s",
+      "file_uri": "https://generativelanguage.googleapis.com/v1beta/files/tmmbmlir215s",
+      "path": "grounding\\pdfs\\posturalhypotension-brochure-final-customizable-508.pdf",
+      "sha256": "fae3ccf850fe4766359d96d7e930851051809ea8a0a24d237f678ca2d18e021c"
+    },
+    {
+      "cached": "True",
+      "file_name": "files/j0qaecwf6vtt",
+      "file_uri": "https://generativelanguage.googleapis.com/v1beta/files/j0qaecwf6vtt",
+      "path": "grounding\\pdfs\\stayindependent-final-customizable-508.pdf",
+      "sha256": "b81e537a44289015354e86beeb5ec71bfa14cd9a279835af667d13d85cc0391c"
+    },
+    {
+      "cached": "True",
+      "file_name": "files/p9d0xg7gqvz2",
+      "file_uri": "https://generativelanguage.googleapis.com/v1beta/files/p9d0xg7gqvz2",
+      "path": "grounding\\pdfs\\steadi-brochure-chairriseex-508.pdf",
+      "sha256": "19f9988104c198ca15c6fa5adc679cc29d3aff6b35fd5ba5a4022147f2fe7e00"
+    },
+    {
+      "cached": "True",
+      "file_name": "files/vnqg8o0087dg",
+      "file_uri": "https://generativelanguage.googleapis.com/v1beta/files/vnqg8o0087dg",
+      "path": "grounding\\pdfs\\steadi-brochure-checkforsafety-508.pdf",
+      "sha256": "f247ac4663d733474acfd2e1b79e524ee1dd13b8a5b31a96327419b9150986eb"
+    },
+    {
+      "cached": "True",
+      "file_name": "files/t7pf9kbppnfx",
+      "file_uri": "https://generativelanguage.googleapis.com/v1beta/files/t7pf9kbppnfx",
+      "path": "grounding\\pdfs\\steadi-brochure-postural-hypotension-508.pdf",
+      "sha256": "d45a85744e93d45b56e16283cc72ac728f071d275afe6f6d5295d846040e4680"
+    },
+    {
+      "cached": "True",
+      "file_name": "files/pg2a7pqu1x02",
+      "file_uri": "https://generativelanguage.googleapis.com/v1beta/files/pg2a7pqu1x02",
+      "path": "grounding\\pdfs\\steadi-brochure-stayindependent-508.pdf",
+      "sha256": "f7503e7a96f06d783d70aaf4107f8fb6e85b0ae6428c5af8d875868c88db46b4"
+    },
+    {
+      "cached": "True",
+      "file_name": "files/l3ape8c38eow",
+      "file_uri": "https://generativelanguage.googleapis.com/v1beta/files/l3ape8c38eow",
+      "path": "grounding\\pdfs\\steadi-brochure-whatyoucando-508.pdf",
+      "sha256": "a84d88793e46ea265cc94175fdfee2fd1853cdd4567b78431e2395a54261a6be"
+    },
+    {
+      "cached": "True",
+      "file_name": "files/vw3kt7ysss4b",
+      "file_uri": "https://generativelanguage.googleapis.com/v1beta/files/vw3kt7ysss4b",
+      "path": "grounding\\pdfs\\steadi-caregiverbrochure.pdf",
+      "sha256": "5f7324198b804878e1fa0893951e92e2853ed2860e82da41b6f23024890bb732"
+    },
+    {
+      "cached": "True",
+      "file_name": "files/bf5emhcmd55y",
+      "file_uri": "https://generativelanguage.googleapis.com/v1beta/files/bf5emhcmd55y",
+      "path": "grounding\\pdfs\\STEADI_Feet_Footwear_Guide_O.pdf",
+      "sha256": "223fa46e1de3cd12fc8a5fa7c671711fd2e68a7327b9b57f6d27920508997e1b"
+    },
+    {
+      "cached": "True",
+      "file_name": "files/xclh6l6gcs86",
+      "file_uri": "https://generativelanguage.googleapis.com/v1beta/files/xclh6l6gcs86",
+      "path": "grounding\\pdfs\\whatyoucando-brochure-final-customizable-508.pdf",
+      "sha256": "b4d1c98c2b9d417357b081f19f23be7d12601979c3fc52eeda9eb9e313b25126"
+    }
+  ],
+  "grounding_rows_used": 16,
+  "image_edit_instructions": "Apply these visible edits only: Remove the black power cords trailing across the floor and reposition them neatly against the baseboard; Shift the black coffee table approximately 6 inches away from the sofa to widen the walking path; Clear the laptop and headphones from the top of the coffee table; Remove all books from both the top surface and the lower shelf of the coffee table; Place a sturdy floor lamp in the space between the sofa and the sliding glass door to improve visibility; Keep room layout and camera viewpoint unchanged. Keep room layout and camera viewpoint unchanged.",
+  "image_edit_instructions_nonempty": true,
+  "image_edit_instructions_source": "extracted_or_synthesized",
+  "image_model": "gemini-2.5-flash-image",
+  "image_visual_delta_score": 0.16422285857024016,
+  "input_image": "D:\\Projects\\fall_risk\\inputs\\images\\case_002__Living_Room_1_-_Flickr_-_GregTheBusker.jpg",
+  "min_visual_delta": 0.005,
+  "model_cache_enabled": false,
+  "prompt_hash_sha256": "fa43b7c9cc452d0affe3d0b8f78fe4f148b9b25f7a669b0c8ac2ac9788fda446",
+  "retry_max": 20,
+  "started_at": "2026-02-17T04:53:37.709568+00:00",
+  "status": "success",
+  "temperature": 0.15
+}

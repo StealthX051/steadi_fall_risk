@@ -1,0 +1,30 @@
+# One Wikimedia Commons File page URL per line.
+# Example:
+# https://commons.wikimedia.org/wiki/File:Example.jpg
+https://commons.wikimedia.org/wiki/File:Modern_Living_Room.jpg
+https://commons.wikimedia.org/wiki/File:Living_Room_1_-_Flickr_-_GregTheBusker.jpg
+https://commons.wikimedia.org/wiki/File:Living_room_in_Winnipeg.jpg
+https://commons.wikimedia.org/wiki/File:Living_room_01335.JPG
+https://commons.wikimedia.org/wiki/File:Living_room_main.jpg
+https://commons.wikimedia.org/wiki/File:Kitchen_and_Living_Room_Singlewide.jpg
+https://commons.wikimedia.org/wiki/File:Bedroom_Make_Over-_Keep_it_simple_-_New_Orleans.jpg
+https://commons.wikimedia.org/wiki/File:Messy_Bedroom_New_Orleans_Oct_2017_-_01.jpg
+https://commons.wikimedia.org/wiki/File:Bedroom_of_guesthouse.jpg
+https://commons.wikimedia.org/wiki/File:My_bedroom,_Merchiston_Place,_Nov_1988.jpg
+https://commons.wikimedia.org/wiki/File:New_bed.jpg
+https://commons.wikimedia.org/wiki/File:Bedroom_large_double_bed.jpg
+https://commons.wikimedia.org/wiki/File:Prefab_Gabalfa_-_Schlafzimmer.jpg
+https://commons.wikimedia.org/wiki/File:Bedroom_in_the_Bosniak_house.jpg
+https://commons.wikimedia.org/wiki/File:The_Bedroom_(4522955767).jpg
+https://commons.wikimedia.org/wiki/File:Bathroom_Number_London_Cheerberry.jpg
+https://commons.wikimedia.org/wiki/File:1823_Bathroom_-_New_Orleans_-_Sink.jpg
+https://commons.wikimedia.org/wiki/File:1823_Bathroom_-tub_and_toilet_-_New_Orleans.jpg
+https://commons.wikimedia.org/wiki/File:Renaissance_Reno_-_June_2019_-_Stierch_09.jpg
+https://commons.wikimedia.org/wiki/File:Burlington_Bathroom_setting_at_Deluxe_bathrooms.jpg
+https://commons.wikimedia.org/wiki/File:Fiora_Bathroom_setting_at_Deluxe_bathrooms.jpg
+https://commons.wikimedia.org/wiki/File:Box_de_vidro_em_banheiro.jpg
+https://commons.wikimedia.org/wiki/File:Kitchen_Layout_2.jpg
+https://commons.wikimedia.org/wiki/File:New_Kitchen_-_mark_1.jpg
+https://commons.wikimedia.org/wiki/File:Parsons_Kansas_-_Kitchen_after.jpg
+https://commons.wikimedia.org/wiki/File:Home_Kitchen,_136_Libby_Lane_on_Lake_Martin,_AL.jpg
+https://commons.wikimedia.org/wiki/File:Kitchen_with_island,_New_Orleans_2007.jpg

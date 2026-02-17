@@ -1,0 +1,100 @@
+{
+  "continue": {
+    "iistart": "2006-02-01T22:08:47Z",
+    "continue": "||"
+  },
+  "query": {
+    "normalized": [
+      {
+        "from": "File:Living_room_01335.JPG",
+        "to": "File:Living room 01335.JPG"
+      }
+    ],
+    "pages": {
+      "540544": {
+        "pageid": 540544,
+        "ns": 6,
+        "title": "File:Living room 01335.JPG",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Living_room_01335.JPG",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Living_room_01335.JPG",
+            "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=540544",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2010-04-24 12:52:01",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Living room 01335",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Living rooms|Files with no machine-readable source|Self-published work|PD-self|Assumed own work|Photographs taken on 2006-01-28",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "totalmovie, Living Room, Jan. 2006",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "28 January 2006 (according to <span lang=\"en\" dir=\"ltr\"><a href=\"https://en.wikipedia.org/wiki/Exif\" class=\"extiw\" title=\"en:Exif\">Exif</a></span> data)",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "No machine-readable source provided. Own work assumed (based on copyright claims).",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "No machine-readable author provided. <a href=\"//commons.wikimedia.org/w/index.php?title=User:Totalmovie~commonswiki&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Totalmovie~commonswiki (page does not exist)\">Totalmovie~commonswiki</a> assumed (based on copyright claims).",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "Public domain",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Public domain",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Copyrighted": {
+                "value": "False",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "pd",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

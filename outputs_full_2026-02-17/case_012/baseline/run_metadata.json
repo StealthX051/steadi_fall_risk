@@ -1,0 +1,56 @@
+{
+  "analysis_model": "gemini-3-flash-preview",
+  "attempts": {
+    "image": [
+      {
+        "attempt": 1,
+        "status": "success",
+        "step": "image",
+        "timestamp": "2026-02-17T05:58:00.909629+00:00"
+      }
+    ],
+    "instructions": [],
+    "text": [
+      {
+        "attempt": 1,
+        "status": "success",
+        "step": "text",
+        "timestamp": "2026-02-17T05:57:49.306867+00:00"
+      }
+    ]
+  },
+  "cache": {
+    "image": {
+      "key": "150f222cb9d85e96ea644ea387062d3f9c80697bb573b61694de6c5572b688e1",
+      "path": "outputs_full_2026-02-17\\_model_cache\\image\\150f222cb9d85e96ea644ea387062d3f9c80697bb573b61694de6c5572b688e1.png",
+      "status": "miss_stored"
+    },
+    "instructions": {
+      "status": "not_applicable"
+    },
+    "text": {
+      "key": "2e180446433468cf0b89133540e626b52cae356120433e124d9279259f6aa283",
+      "path": "outputs_full_2026-02-17\\_model_cache\\analysis\\2e180446433468cf0b89133540e626b52cae356120433e124d9279259f6aa283.txt",
+      "status": "miss_stored"
+    }
+  },
+  "case_id": "case_012",
+  "completed_at": "2026-02-17T05:58:11.929526+00:00",
+  "condition": "baseline",
+  "grounding_pdf_count": 0,
+  "grounding_pdf_refs": [],
+  "grounding_rows_used": 0,
+  "image_edit_instructions": "Add a black metal U-shaped bed assist rail to the left side of the bed near the pillow area. Place a thin, rectangular non-slip rug on the floor alongside the left side of the bed. Shorten the purple bedspread so its bottom edge sits several inches above the floor. Finally, add small, rounded clear bumpers to the front corners of the white nightstand.",
+  "image_edit_instructions_nonempty": true,
+  "image_edit_instructions_source": "extracted_or_synthesized",
+  "image_model": "gemini-2.5-flash-image",
+  "image_visual_delta_score": 0.296051025390625,
+  "input_image": "D:\\Projects\\fall_risk\\inputs\\images\\case_012__Bedroom_large_double_bed.jpg",
+  "min_visual_delta": 0.005,
+  "model_cache_enabled": true,
+  "prompt_hash_sha256": "0dce90032028c39c7d2b590703b62850d964640ac48d924ccdbf23ce12825eb6",
+  "retry_max": 20,
+  "started_at": "2026-02-17T05:57:49.302870+00:00",
+  "status": "success",
+  "temperature": 0.15
+}

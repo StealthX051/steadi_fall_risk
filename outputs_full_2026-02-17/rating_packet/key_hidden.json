@@ -1,0 +1,222 @@
+{
+  "cases": {
+    "case_001": {
+      "A_condition": "baseline",
+      "A_image_available": true,
+      "A_text_available": true,
+      "B_condition": "enhanced",
+      "B_image_available": true,
+      "B_text_available": true
+    },
+    "case_002": {
+      "A_condition": "enhanced",
+      "A_image_available": true,
+      "A_text_available": true,
+      "B_condition": "baseline",
+      "B_image_available": true,
+      "B_text_available": true
+    },
+    "case_003": {
+      "A_condition": "baseline",
+      "A_image_available": true,
+      "A_text_available": true,
+      "B_condition": "enhanced",
+      "B_image_available": true,
+      "B_text_available": true
+    },
+    "case_004": {
+      "A_condition": "baseline",
+      "A_image_available": true,
+      "A_text_available": true,
+      "B_condition": "enhanced",
+      "B_image_available": true,
+      "B_text_available": true
+    },
+    "case_005": {
+      "A_condition": "baseline",
+      "A_image_available": true,
+      "A_text_available": true,
+      "B_condition": "enhanced",
+      "B_image_available": true,
+      "B_text_available": true
+    },
+    "case_006": {
+      "A_condition": "baseline",
+      "A_image_available": true,
+      "A_text_available": true,
+      "B_condition": "enhanced",
+      "B_image_available": true,
+      "B_text_available": true
+    },
+    "case_007": {
+      "A_condition": "baseline",
+      "A_image_available": true,
+      "A_text_available": true,
+      "B_condition": "enhanced",
+      "B_image_available": true,
+      "B_text_available": true
+    },
+    "case_008": {
+      "A_condition": "enhanced",
+      "A_image_available": true,
+      "A_text_available": true,
+      "B_condition": "baseline",
+      "B_image_available": true,
+      "B_text_available": true
+    },
+    "case_009": {
+      "A_condition": "baseline",
+      "A_image_available": true,
+      "A_text_available": true,
+      "B_condition": "enhanced",
+      "B_image_available": true,
+      "B_text_available": true
+    },
+    "case_010": {
+      "A_condition": "enhanced",
+      "A_image_available": true,
+      "A_text_available": true,
+      "B_condition": "baseline",
+      "B_image_available": true,
+      "B_text_available": true
+    },
+    "case_011": {
+      "A_condition": "baseline",
+      "A_image_available": true,
+      "A_text_available": true,
+      "B_condition": "enhanced",
+      "B_image_available": true,
+      "B_text_available": true
+    },
+    "case_012": {
+      "A_condition": "baseline",
+      "A_image_available": true,
+      "A_text_available": true,
+      "B_condition": "enhanced",
+      "B_image_available": true,
+      "B_text_available": true
+    },
+    "case_013": {
+      "A_condition": "enhanced",
+      "A_image_available": true,
+      "A_text_available": true,
+      "B_condition": "baseline",
+      "B_image_available": true,
+      "B_text_available": true
+    },
+    "case_014": {
+      "A_condition": "baseline",
+      "A_image_available": true,
+      "A_text_available": true,
+      "B_condition": "enhanced",
+      "B_image_available": true,
+      "B_text_available": true
+    },
+    "case_015": {
+      "A_condition": "baseline",
+      "A_image_available": true,
+      "A_text_available": true,
+      "B_condition": "enhanced",
+      "B_image_available": true,
+      "B_text_available": true
+    },
+    "case_016": {
+      "A_condition": "baseline",
+      "A_image_available": true,
+      "A_text_available": true,
+      "B_condition": "enhanced",
+      "B_image_available": true,
+      "B_text_available": true
+    },
+    "case_017": {
+      "A_condition": "baseline",
+      "A_image_available": true,
+      "A_text_available": true,
+      "B_condition": "enhanced",
+      "B_image_available": true,
+      "B_text_available": true
+    },
+    "case_018": {
+      "A_condition": "enhanced",
+      "A_image_available": true,
+      "A_text_available": true,
+      "B_condition": "baseline",
+      "B_image_available": true,
+      "B_text_available": true
+    },
+    "case_019": {
+      "A_condition": "baseline",
+      "A_image_available": true,
+      "A_text_available": true,
+      "B_condition": "enhanced",
+      "B_image_available": true,
+      "B_text_available": true
+    },
+    "case_020": {
+      "A_condition": "enhanced",
+      "A_image_available": true,
+      "A_text_available": true,
+      "B_condition": "baseline",
+      "B_image_available": true,
+      "B_text_available": true
+    },
+    "case_021": {
+      "A_condition": "baseline",
+      "A_image_available": true,
+      "A_text_available": true,
+      "B_condition": "enhanced",
+      "B_image_available": true,
+      "B_text_available": true
+    },
+    "case_022": {
+      "A_condition": "enhanced",
+      "A_image_available": true,
+      "A_text_available": true,
+      "B_condition": "baseline",
+      "B_image_available": true,
+      "B_text_available": true
+    },
+    "case_023": {
+      "A_condition": "enhanced",
+      "A_image_available": true,
+      "A_text_available": true,
+      "B_condition": "baseline",
+      "B_image_available": true,
+      "B_text_available": true
+    },
+    "case_024": {
+      "A_condition": "baseline",
+      "A_image_available": true,
+      "A_text_available": true,
+      "B_condition": "enhanced",
+      "B_image_available": true,
+      "B_text_available": true
+    },
+    "case_025": {
+      "A_condition": "baseline",
+      "A_image_available": true,
+      "A_text_available": true,
+      "B_condition": "enhanced",
+      "B_image_available": true,
+      "B_text_available": true
+    },
+    "case_026": {
+      "A_condition": "baseline",
+      "A_image_available": true,
+      "A_text_available": true,
+      "B_condition": "enhanced",
+      "B_image_available": true,
+      "B_text_available": true
+    },
+    "case_027": {
+      "A_condition": "enhanced",
+      "A_image_available": true,
+      "A_text_available": true,
+      "B_condition": "baseline",
+      "B_image_available": true,
+      "B_text_available": true
+    }
+  },
+  "created_at": "2026-02-17T20:42:13.329149+00:00",
+  "seed": 1337
+}

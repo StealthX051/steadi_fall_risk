@@ -1,0 +1,56 @@
+{
+  "analysis_model": "gemini-3-flash-preview",
+  "attempts": {
+    "image": [
+      {
+        "attempt": 1,
+        "status": "success",
+        "step": "image",
+        "timestamp": "2026-02-17T06:02:31.364747+00:00"
+      }
+    ],
+    "instructions": [],
+    "text": [
+      {
+        "attempt": 1,
+        "status": "success",
+        "step": "text",
+        "timestamp": "2026-02-17T06:02:21.310009+00:00"
+      }
+    ]
+  },
+  "cache": {
+    "image": {
+      "key": "6c80cf6dc8b6e53fcaf43a912702b7eaf8cec1c893245d7baa63d3203469ecd6",
+      "path": "outputs_full_2026-02-17\\_model_cache\\image\\6c80cf6dc8b6e53fcaf43a912702b7eaf8cec1c893245d7baa63d3203469ecd6.png",
+      "status": "miss_stored"
+    },
+    "instructions": {
+      "status": "not_applicable"
+    },
+    "text": {
+      "key": "5b4e137b13ceb193e1fc6bfa9b8ca617433fd90a8c0d470009344cb58fc42808",
+      "path": "outputs_full_2026-02-17\\_model_cache\\analysis\\5b4e137b13ceb193e1fc6bfa9b8ca617433fd90a8c0d470009344cb58fc42808.txt",
+      "status": "miss_stored"
+    }
+  },
+  "case_id": "case_017",
+  "completed_at": "2026-02-17T06:02:38.947847+00:00",
+  "condition": "baseline",
+  "grounding_pdf_count": 0,
+  "grounding_pdf_refs": [],
+  "grounding_rows_used": 0,
+  "image_edit_instructions": "Remove the white electrical cord from the floor near the trash can and close the partially open drawer at the bottom left. Clear most of the items off the countertop, leaving only the hand soap and toothbrush. Add a textured non-slip mat inside the bathtub and a vertical grab bar on the wall near the tub's entry point. Finally, place a small, low-profile non-slip rug on the floor in front of the sink.",
+  "image_edit_instructions_nonempty": true,
+  "image_edit_instructions_source": "extracted_or_synthesized",
+  "image_model": "gemini-2.5-flash-image",
+  "image_visual_delta_score": 0.2235682805379232,
+  "input_image": "D:\\Projects\\fall_risk\\inputs\\images\\case_017__1823_Bathroom_-_New_Orleans_-_Sink.jpg",
+  "min_visual_delta": 0.005,
+  "model_cache_enabled": true,
+  "prompt_hash_sha256": "0dce90032028c39c7d2b590703b62850d964640ac48d924ccdbf23ce12825eb6",
+  "retry_max": 20,
+  "started_at": "2026-02-17T06:02:21.303999+00:00",
+  "status": "success",
+  "temperature": 0.15
+}

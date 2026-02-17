@@ -1,0 +1,17 @@
+Hazards observed:
+- Low bed height
+- Poor lighting
+- Floor clutter
+- Low furniture with sharp edges
+- Lack of support
+- Raise the bed height
+- Increase lighting
+- Clear all walking paths
+
+Top recommendations:
+- Low bed height: The bed is very close to the floor, which requires significant strength and balance to sit down or stand up safely.
+- Poor lighting: The room is quite dim overall, and the bright glare from the window can make it difficult for eyes to adjust, hiding obstacles in the shadows.
+- Floor clutter: There is a basket or object in the immediate walking path in the foreground.
+
+Additional suggestions:
+(not provided)

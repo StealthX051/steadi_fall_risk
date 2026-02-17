@@ -1,0 +1,56 @@
+{
+  "analysis_model": "gemini-3-flash-preview",
+  "attempts": {
+    "image": [
+      {
+        "attempt": 1,
+        "status": "success",
+        "step": "image",
+        "timestamp": "2026-02-17T06:01:32.266531+00:00"
+      }
+    ],
+    "instructions": [],
+    "text": [
+      {
+        "attempt": 1,
+        "status": "success",
+        "step": "text",
+        "timestamp": "2026-02-17T06:01:22.840255+00:00"
+      }
+    ]
+  },
+  "cache": {
+    "image": {
+      "key": "31b319245e0260002e8007638904500b1a6f5e1ca0ae8be59f7953a0427af62d",
+      "path": "outputs_full_2026-02-17\\_model_cache\\image\\31b319245e0260002e8007638904500b1a6f5e1ca0ae8be59f7953a0427af62d.png",
+      "status": "miss_stored"
+    },
+    "instructions": {
+      "status": "not_applicable"
+    },
+    "text": {
+      "key": "9691a56cddb9c177e871c131c91bf642aa6cbef06833f061b9885ec4ce495d52",
+      "path": "outputs_full_2026-02-17\\_model_cache\\analysis\\9691a56cddb9c177e871c131c91bf642aa6cbef06833f061b9885ec4ce495d52.txt",
+      "status": "miss_stored"
+    }
+  },
+  "case_id": "case_016",
+  "completed_at": "2026-02-17T06:01:42.645517+00:00",
+  "condition": "baseline",
+  "grounding_pdf_count": 0,
+  "grounding_pdf_refs": [],
+  "grounding_rows_used": 0,
+  "image_edit_instructions": "Add a horizontal stainless steel grab bar to the back wall of the shower and a vertical one near the door frame. Place a white shower chair inside the stall. Add a textured, light-colored non-slip mat to the shower floor. Move the blue and yellow bottles from the window sill to a new, lower shelf mounted inside the shower at waist height.",
+  "image_edit_instructions_nonempty": true,
+  "image_edit_instructions_source": "extracted_or_synthesized",
+  "image_model": "gemini-2.5-flash-image",
+  "image_visual_delta_score": 0.511128646095784,
+  "input_image": "D:\\Projects\\fall_risk\\inputs\\images\\case_016__Bathroom_Number_London_Cheerberry.jpg",
+  "min_visual_delta": 0.005,
+  "model_cache_enabled": true,
+  "prompt_hash_sha256": "0dce90032028c39c7d2b590703b62850d964640ac48d924ccdbf23ce12825eb6",
+  "retry_max": 20,
+  "started_at": "2026-02-17T06:01:22.836257+00:00",
+  "status": "success",
+  "temperature": 0.15
+}

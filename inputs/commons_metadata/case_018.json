@@ -1,0 +1,101 @@
+{
+  "batchcomplete": "",
+  "query": {
+    "normalized": [
+      {
+        "from": "File:1823_Bathroom_-tub_and_toilet_-_New_Orleans.jpg",
+        "to": "File:1823 Bathroom -tub and toilet - New Orleans.jpg"
+      }
+    ],
+    "pages": {
+      "101113325": {
+        "pageid": 101113325,
+        "ns": 6,
+        "title": "File:1823 Bathroom -tub and toilet - New Orleans.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/1823_Bathroom_-tub_and_toilet_-_New_Orleans.jpg",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:1823_Bathroom_-tub_and_toilet_-_New_Orleans.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=101113325",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2021-03-05 19:53:02",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "1823 Bathroom -tub and toilet - New Orleans",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Bathrooms in the 2000s|Flickr images reviewed by FlickreviewR 2|Bathrooms in New Orleans",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Bathroom, New Orleans",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2008-03-15",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.flickr.com/photos/quirky/2361252759/\">https://www.flickr.com/photos/quirky/2361252759/</a>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "Wendy Harman",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY 2.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution 2.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by/2.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-2.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

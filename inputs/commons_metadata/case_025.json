@@ -1,0 +1,101 @@
+{
+  "batchcomplete": "",
+  "query": {
+    "normalized": [
+      {
+        "from": "File:Parsons_Kansas_-_Kitchen_after.jpg",
+        "to": "File:Parsons Kansas - Kitchen after.jpg"
+      }
+    ],
+    "pages": {
+      "144898374": {
+        "pageid": 144898374,
+        "ns": 6,
+        "title": "File:Parsons Kansas - Kitchen after.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/2/22/Parsons_Kansas_-_Kitchen_after.jpg",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Parsons_Kansas_-_Kitchen_after.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=144898374",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2024-02-02 00:30:09",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Parsons Kansas - Kitchen after",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Parsons, Kansas|Flickr images missing SDC creator|Flickr images missing SDC source of file|Flickr images reviewed by FlickreviewR 2|Home kitchens in the United States|White kitchen appliances|Home kitchens in the 2000s|Beige kitchen cabinets",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Where the toaster oven sits now was previously a dead corner where things would go to die.  The space between the counter and the cabinets is too low for most anything and the proximity to the stove makes it an unusable work surface for most projects.  The toaster oven there at an angle makes better use of the dead space and makes that corner much brighter.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2008-05-01 13:49:57",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.flickr.com/photos/elasticsoul/2457667318/\">https://www.flickr.com/photos/elasticsoul/2457667318/</a>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "Kelly",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 2.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 2.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/2.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-2.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

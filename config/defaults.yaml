@@ -1,0 +1,16 @@
+paths:
+  manifest: inputs/manifest.csv
+  outdir: outputs
+  grounding_manifest: grounding/steadi_sources.csv
+
+models:
+  analysis_model: gemini-3-flash-preview
+  image_model: gemini-2.5-flash-image
+
+generation:
+  temperature: 0.15
+  retry_max: 20
+  seed: 1337
+
+safety:
+  content_block_level: medium_and_above

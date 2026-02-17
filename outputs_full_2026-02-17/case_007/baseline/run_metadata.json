@@ -1,0 +1,56 @@
+{
+  "analysis_model": "gemini-3-flash-preview",
+  "attempts": {
+    "image": [
+      {
+        "attempt": 1,
+        "status": "success",
+        "step": "image",
+        "timestamp": "2026-02-17T05:53:23.863816+00:00"
+      }
+    ],
+    "instructions": [],
+    "text": [
+      {
+        "attempt": 1,
+        "status": "success",
+        "step": "text",
+        "timestamp": "2026-02-17T05:53:13.356464+00:00"
+      }
+    ]
+  },
+  "cache": {
+    "image": {
+      "key": "ce82a8cbd741c64df7835c53aff618c806af1795656d757dbf8e593a68c8a248",
+      "path": "outputs_full_2026-02-17\\_model_cache\\image\\ce82a8cbd741c64df7835c53aff618c806af1795656d757dbf8e593a68c8a248.png",
+      "status": "miss_stored"
+    },
+    "instructions": {
+      "status": "not_applicable"
+    },
+    "text": {
+      "key": "2698efc7125eaa0a57d6421b51980c7066110c87b66c6e614aa3fa623e452124",
+      "path": "outputs_full_2026-02-17\\_model_cache\\analysis\\2698efc7125eaa0a57d6421b51980c7066110c87b66c6e614aa3fa623e452124.txt",
+      "status": "miss_stored"
+    }
+  },
+  "case_id": "case_007",
+  "completed_at": "2026-02-17T05:53:31.750684+00:00",
+  "condition": "baseline",
+  "grounding_pdf_count": 0,
+  "grounding_pdf_refs": [],
+  "grounding_rows_used": 0,
+  "image_edit_instructions": "Add a large, light-colored, low-pile area rug under the bed that extends several feet into the room. Replace the thin bedside lamp with a lamp that has a wide, heavy base. Shorten the white bedskirt so it no longer touches the floor. Add a small, glowing nightlight into the electrical outlet visible near the desk.",
+  "image_edit_instructions_nonempty": true,
+  "image_edit_instructions_source": "extracted_or_synthesized",
+  "image_model": "gemini-2.5-flash-image",
+  "image_visual_delta_score": 0.2882671875,
+  "input_image": "D:\\Projects\\fall_risk\\inputs\\images\\case_007__Bedroom_Make_Over-_Keep_it_simple_-_New_Orleans.jpg",
+  "min_visual_delta": 0.005,
+  "model_cache_enabled": true,
+  "prompt_hash_sha256": "0dce90032028c39c7d2b590703b62850d964640ac48d924ccdbf23ce12825eb6",
+  "retry_max": 20,
+  "started_at": "2026-02-17T05:53:13.354464+00:00",
+  "status": "success",
+  "temperature": 0.15
+}

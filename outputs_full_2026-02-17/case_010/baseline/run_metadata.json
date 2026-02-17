@@ -1,0 +1,56 @@
+{
+  "analysis_model": "gemini-3-flash-preview",
+  "attempts": {
+    "image": [
+      {
+        "attempt": 1,
+        "status": "success",
+        "step": "image",
+        "timestamp": "2026-02-17T05:56:19.715109+00:00"
+      }
+    ],
+    "instructions": [],
+    "text": [
+      {
+        "attempt": 1,
+        "status": "success",
+        "step": "text",
+        "timestamp": "2026-02-17T05:56:09.943377+00:00"
+      }
+    ]
+  },
+  "cache": {
+    "image": {
+      "key": "0d99c36bf34d8ef0a793282f4bb883260164cf2f71f402f757357371f0e8808a",
+      "path": "outputs_full_2026-02-17\\_model_cache\\image\\0d99c36bf34d8ef0a793282f4bb883260164cf2f71f402f757357371f0e8808a.png",
+      "status": "miss_stored"
+    },
+    "instructions": {
+      "status": "not_applicable"
+    },
+    "text": {
+      "key": "12d8d9e1dfa9947bcdc9e3e36deb5e41488b64e691ae251425385e7dfc1388bc",
+      "path": "outputs_full_2026-02-17\\_model_cache\\analysis\\12d8d9e1dfa9947bcdc9e3e36deb5e41488b64e691ae251425385e7dfc1388bc.txt",
+      "status": "miss_stored"
+    }
+  },
+  "case_id": "case_010",
+  "completed_at": "2026-02-17T05:56:27.438149+00:00",
+  "condition": "baseline",
+  "grounding_pdf_count": 0,
+  "grounding_pdf_refs": [],
+  "grounding_rows_used": 0,
+  "image_edit_instructions": "** Remove the electrical cord stretching across the floor and the clutter (boxes, paper, bottle) from the floor area. Move the space heater against the wall and away from the curtains. Push the chair fully under the desk. Increase the overall brightness of the image to show a well-lit room without deep shadows on the floor.",
+  "image_edit_instructions_nonempty": true,
+  "image_edit_instructions_source": "extracted_or_synthesized",
+  "image_model": "gemini-2.5-flash-image",
+  "image_visual_delta_score": 0.24703101579614897,
+  "input_image": "D:\\Projects\\fall_risk\\inputs\\images\\case_010__My_bedroom_2C_Merchiston_Place_2C_Nov_1988.jpg",
+  "min_visual_delta": 0.005,
+  "model_cache_enabled": true,
+  "prompt_hash_sha256": "0dce90032028c39c7d2b590703b62850d964640ac48d924ccdbf23ce12825eb6",
+  "retry_max": 20,
+  "started_at": "2026-02-17T05:56:09.941375+00:00",
+  "status": "success",
+  "temperature": 0.15
+}

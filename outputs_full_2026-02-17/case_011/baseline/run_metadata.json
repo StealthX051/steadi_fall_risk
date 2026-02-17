@@ -1,0 +1,56 @@
+{
+  "analysis_model": "gemini-3-flash-preview",
+  "attempts": {
+    "image": [
+      {
+        "attempt": 1,
+        "status": "success",
+        "step": "image",
+        "timestamp": "2026-02-17T05:57:08.217560+00:00"
+      }
+    ],
+    "instructions": [],
+    "text": [
+      {
+        "attempt": 1,
+        "status": "success",
+        "step": "text",
+        "timestamp": "2026-02-17T05:56:59.040552+00:00"
+      }
+    ]
+  },
+  "cache": {
+    "image": {
+      "key": "444eda188f3b46ee1cc8fcaaacc2c39ced613c06b23fae804a19d39f77c7778a",
+      "path": "outputs_full_2026-02-17\\_model_cache\\image\\444eda188f3b46ee1cc8fcaaacc2c39ced613c06b23fae804a19d39f77c7778a.png",
+      "status": "miss_stored"
+    },
+    "instructions": {
+      "status": "not_applicable"
+    },
+    "text": {
+      "key": "a5ad13dcf24bef8a1d2e0c0350161d0bab0463d5ec694f893d612c6944c14d55",
+      "path": "outputs_full_2026-02-17\\_model_cache\\analysis\\a5ad13dcf24bef8a1d2e0c0350161d0bab0463d5ec694f893d612c6944c14d55.txt",
+      "status": "miss_stored"
+    }
+  },
+  "case_id": "case_011",
+  "completed_at": "2026-02-17T05:57:17.365023+00:00",
+  "condition": "baseline",
+  "grounding_pdf_count": 0,
+  "grounding_pdf_refs": [],
+  "grounding_rows_used": 0,
+  "image_edit_instructions": "Remove the metal wire crate from the bottom foreground and the loose electrical cord hanging from the side of the tall dresser. Add a small, glowing nightlight to the wall outlet located between the bed and the dresser.",
+  "image_edit_instructions_nonempty": true,
+  "image_edit_instructions_source": "extracted_or_synthesized",
+  "image_model": "gemini-2.5-flash-image",
+  "image_visual_delta_score": 0.19858864565869025,
+  "input_image": "D:\\Projects\\fall_risk\\inputs\\images\\case_011__New_bed.jpg",
+  "min_visual_delta": 0.005,
+  "model_cache_enabled": true,
+  "prompt_hash_sha256": "0dce90032028c39c7d2b590703b62850d964640ac48d924ccdbf23ce12825eb6",
+  "retry_max": 20,
+  "started_at": "2026-02-17T05:56:59.038554+00:00",
+  "status": "success",
+  "temperature": 0.15
+}

@@ -1,0 +1,21 @@
+name: steadi_fall_risk
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pandas
+  - numpy
+  - pydantic
+  - pyyaml
+  - python-dotenv
+  - jinja2
+  - typer
+  - pillow
+  - imageio
+  - scipy
+  - statsmodels
+  - requests
+  - pytest
+  - pip
+  - pip:
+      - google-genai

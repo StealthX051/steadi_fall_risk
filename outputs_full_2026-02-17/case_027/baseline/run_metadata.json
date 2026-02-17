@@ -1,0 +1,56 @@
+{
+  "analysis_model": "gemini-3-flash-preview",
+  "attempts": {
+    "image": [
+      {
+        "attempt": 1,
+        "status": "success",
+        "step": "image",
+        "timestamp": "2026-02-17T06:11:30.556457+00:00"
+      }
+    ],
+    "instructions": [],
+    "text": [
+      {
+        "attempt": 1,
+        "status": "success",
+        "step": "text",
+        "timestamp": "2026-02-17T06:11:18.097084+00:00"
+      }
+    ]
+  },
+  "cache": {
+    "image": {
+      "key": "905e02c48b8ef450aa045206eba8a1fafc200292fb3ff97b22273196212c97df",
+      "path": "outputs_full_2026-02-17\\_model_cache\\image\\905e02c48b8ef450aa045206eba8a1fafc200292fb3ff97b22273196212c97df.png",
+      "status": "miss_stored"
+    },
+    "instructions": {
+      "status": "not_applicable"
+    },
+    "text": {
+      "key": "83ab59a3cad527a7948cf6f00ebda660b745363be8f109221da803e4f5e4411c",
+      "path": "outputs_full_2026-02-17\\_model_cache\\analysis\\83ab59a3cad527a7948cf6f00ebda660b745363be8f109221da803e4f5e4411c.txt",
+      "status": "miss_stored"
+    }
+  },
+  "case_id": "case_027",
+  "completed_at": "2026-02-17T06:11:39.118525+00:00",
+  "condition": "baseline",
+  "grounding_pdf_count": 0,
+  "grounding_pdf_refs": [],
+  "grounding_rows_used": 0,
+  "image_edit_instructions": "Remove all the white debris and blue tape from the floor to show a clean, clear path. Add a bright glow underneath the upper cabinets to simulate new LED task lighting. Move a few items, like a toaster or a stack of plates, from the high cabinets down onto the counter to demonstrate easier access.",
+  "image_edit_instructions_nonempty": true,
+  "image_edit_instructions_source": "extracted_or_synthesized",
+  "image_model": "gemini-2.5-flash-image",
+  "image_visual_delta_score": 0.2634258643617021,
+  "input_image": "D:\\Projects\\fall_risk\\inputs\\images\\case_027__Kitchen_with_island_2C_New_Orleans_2007.jpg",
+  "min_visual_delta": 0.005,
+  "model_cache_enabled": true,
+  "prompt_hash_sha256": "0dce90032028c39c7d2b590703b62850d964640ac48d924ccdbf23ce12825eb6",
+  "retry_max": 20,
+  "started_at": "2026-02-17T06:11:18.093570+00:00",
+  "status": "success",
+  "temperature": 0.15
+}

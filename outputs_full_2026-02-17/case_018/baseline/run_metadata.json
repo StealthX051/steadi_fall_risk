@@ -1,0 +1,56 @@
+{
+  "analysis_model": "gemini-3-flash-preview",
+  "attempts": {
+    "image": [
+      {
+        "attempt": 1,
+        "status": "success",
+        "step": "image",
+        "timestamp": "2026-02-17T06:03:16.323926+00:00"
+      }
+    ],
+    "instructions": [],
+    "text": [
+      {
+        "attempt": 1,
+        "status": "success",
+        "step": "text",
+        "timestamp": "2026-02-17T06:03:06.303240+00:00"
+      }
+    ]
+  },
+  "cache": {
+    "image": {
+      "key": "34ffab2c37ca65843b94e8770e2f7947d39e94cce88b816bcfad0cbe75c82258",
+      "path": "outputs_full_2026-02-17\\_model_cache\\image\\34ffab2c37ca65843b94e8770e2f7947d39e94cce88b816bcfad0cbe75c82258.png",
+      "status": "miss_stored"
+    },
+    "instructions": {
+      "status": "not_applicable"
+    },
+    "text": {
+      "key": "291e1b106b1081ef94419daf05e83654150e28eba7a610d482e882f33ea74acd",
+      "path": "outputs_full_2026-02-17\\_model_cache\\analysis\\291e1b106b1081ef94419daf05e83654150e28eba7a610d482e882f33ea74acd.txt",
+      "status": "miss_stored"
+    }
+  },
+  "case_id": "case_018",
+  "completed_at": "2026-02-17T06:03:25.047124+00:00",
+  "condition": "baseline",
+  "grounding_pdf_count": 0,
+  "grounding_pdf_refs": [],
+  "grounding_rows_used": 0,
+  "image_edit_instructions": "** Remove the white cord running from the window to the floor. Add a long, vertical grab bar on the wall to the right of the window. Place a textured, non-slip bath mat on the floor directly in front of the tub. Replace the current toilet seat with a raised toilet seat that has sturdy side handles.",
+  "image_edit_instructions_nonempty": true,
+  "image_edit_instructions_source": "extracted_or_synthesized",
+  "image_model": "gemini-2.5-flash-image",
+  "image_visual_delta_score": 0.17594305674235025,
+  "input_image": "D:\\Projects\\fall_risk\\inputs\\images\\case_018__1823_Bathroom_-tub_and_toilet_-_New_Orleans.jpg",
+  "min_visual_delta": 0.005,
+  "model_cache_enabled": true,
+  "prompt_hash_sha256": "0dce90032028c39c7d2b590703b62850d964640ac48d924ccdbf23ce12825eb6",
+  "retry_max": 20,
+  "started_at": "2026-02-17T06:03:06.301242+00:00",
+  "status": "success",
+  "temperature": 0.15
+}

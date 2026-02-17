@@ -1,0 +1,56 @@
+{
+  "analysis_model": "gemini-3-flash-preview",
+  "attempts": {
+    "image": [
+      {
+        "attempt": 1,
+        "status": "success",
+        "step": "image",
+        "timestamp": "2026-02-17T05:52:35.541363+00:00"
+      }
+    ],
+    "instructions": [],
+    "text": [
+      {
+        "attempt": 1,
+        "status": "success",
+        "step": "text",
+        "timestamp": "2026-02-17T05:52:25.801359+00:00"
+      }
+    ]
+  },
+  "cache": {
+    "image": {
+      "key": "2575fd1ef69f2cbb8e5f156327bfed775c66883b6b98b38a59c1643ce02f28c5",
+      "path": "outputs_full_2026-02-17\\_model_cache\\image\\2575fd1ef69f2cbb8e5f156327bfed775c66883b6b98b38a59c1643ce02f28c5.png",
+      "status": "miss_stored"
+    },
+    "instructions": {
+      "status": "not_applicable"
+    },
+    "text": {
+      "key": "73c05db9acd07c92938535e9ac20046ee7af5802ed5f2b325ec5e41cca6af3a0",
+      "path": "outputs_full_2026-02-17\\_model_cache\\analysis\\73c05db9acd07c92938535e9ac20046ee7af5802ed5f2b325ec5e41cca6af3a0.txt",
+      "status": "miss_stored"
+    }
+  },
+  "case_id": "case_006",
+  "completed_at": "2026-02-17T05:52:43.220244+00:00",
+  "condition": "baseline",
+  "grounding_pdf_count": 0,
+  "grounding_pdf_refs": [],
+  "grounding_rows_used": 0,
+  "image_edit_instructions": "** Move the large green armchair several feet to the left toward the window. Remove the wooden coffee table entirely to open up the center of the room. Add a bright, tall floor lamp in the corner near the kitchen entrance to illuminate the floor transition.",
+  "image_edit_instructions_nonempty": true,
+  "image_edit_instructions_source": "extracted_or_synthesized",
+  "image_model": "gemini-2.5-flash-image",
+  "image_visual_delta_score": 0.11863177623990773,
+  "input_image": "D:\\Projects\\fall_risk\\inputs\\images\\case_006__Kitchen_and_Living_Room_Singlewide.jpg",
+  "min_visual_delta": 0.005,
+  "model_cache_enabled": true,
+  "prompt_hash_sha256": "0dce90032028c39c7d2b590703b62850d964640ac48d924ccdbf23ce12825eb6",
+  "retry_max": 20,
+  "started_at": "2026-02-17T05:52:25.800359+00:00",
+  "status": "success",
+  "temperature": 0.15
+}

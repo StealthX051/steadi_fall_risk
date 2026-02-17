@@ -1,0 +1,56 @@
+{
+  "analysis_model": "gemini-3-flash-preview",
+  "attempts": {
+    "image": [
+      {
+        "attempt": 1,
+        "status": "success",
+        "step": "image",
+        "timestamp": "2026-02-17T06:04:06.776487+00:00"
+      }
+    ],
+    "instructions": [],
+    "text": [
+      {
+        "attempt": 1,
+        "status": "success",
+        "step": "text",
+        "timestamp": "2026-02-17T06:03:58.291971+00:00"
+      }
+    ]
+  },
+  "cache": {
+    "image": {
+      "key": "c389ccfe40ff375ebbcd9f469f9daa10cb82bac57a2fc088d53ca59077f27c6e",
+      "path": "outputs_full_2026-02-17\\_model_cache\\image\\c389ccfe40ff375ebbcd9f469f9daa10cb82bac57a2fc088d53ca59077f27c6e.png",
+      "status": "miss_stored"
+    },
+    "instructions": {
+      "status": "not_applicable"
+    },
+    "text": {
+      "key": "43105ada593d892a026187ab5e0e790a01f9a1fae90d5401aac4f9489ae84550",
+      "path": "outputs_full_2026-02-17\\_model_cache\\analysis\\43105ada593d892a026187ab5e0e790a01f9a1fae90d5401aac4f9489ae84550.txt",
+      "status": "miss_stored"
+    }
+  },
+  "case_id": "case_019",
+  "completed_at": "2026-02-17T06:04:15.590122+00:00",
+  "condition": "baseline",
+  "grounding_pdf_count": 0,
+  "grounding_pdf_refs": [],
+  "grounding_rows_used": 0,
+  "image_edit_instructions": "Remove the white towel from the floor in front of the shower. Add a vertical grab bar to the wall inside the shower near the door opening and a horizontal grab bar on the wall to the left of the toilet. Place a sturdy, waterproof shower chair inside the shower stall.",
+  "image_edit_instructions_nonempty": true,
+  "image_edit_instructions_source": "extracted_or_synthesized",
+  "image_model": "gemini-2.5-flash-image",
+  "image_visual_delta_score": 0.8546069276476023,
+  "input_image": "D:\\Projects\\fall_risk\\inputs\\images\\case_019__Renaissance_Reno_-_June_2019_-_Stierch_09.jpg",
+  "min_visual_delta": 0.005,
+  "model_cache_enabled": true,
+  "prompt_hash_sha256": "0dce90032028c39c7d2b590703b62850d964640ac48d924ccdbf23ce12825eb6",
+  "retry_max": 20,
+  "started_at": "2026-02-17T06:03:58.288971+00:00",
+  "status": "success",
+  "temperature": 0.15
+}
