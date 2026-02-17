@@ -361,3 +361,20 @@ Next 3 tasks:
 1. Regenerate packet with per-rater templates using `--rater_ids`.
 2. Regenerate rating PDF so updated front-cover instructions are included.
 3. Instruct raters to use only allowed codes and return completed per-rater CSV files.
+
+## 2026-02-17 - Git Ignore Hardening for First GitHub Push
+What changed:
+- Reorganized `.gitignore` into explicit sections for secrets, Python caches, build output, IDE files, OS cruft, and runtime logs.
+- Added common Python/tooling ignore patterns (`.pytest_cache`, `.mypy_cache`, `.ruff_cache`, coverage files, build directories).
+- Replaced broad global image-extension ignores with scoped ignore rules for `inputs/images/` and generated output directories.
+- Added ignore rules for regenerated model/upload caches under output folders while keeping audit-relevant run artifacts versionable.
+
+Pending blockers:
+- Existing already-tracked cache/output files remain tracked; `.gitignore` changes only affect new untracked files.
+- Team still needs a policy decision on whether to keep large run directories in Git history versus external artifact storage.
+- A follow-up cleanup commit is required if previously tracked generated caches should be removed from version control.
+
+Next 3 tasks:
+1. Run `git status --short` and confirm only intended files are staged for commit.
+2. If desired, run a separate `git rm --cached ...` cleanup pass for previously tracked generated caches.
+3. Commit and push `.gitignore` and documentation updates with a first-push hygiene message.

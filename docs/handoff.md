@@ -210,3 +210,18 @@ Exact next command(s):
 1. `python scripts/make_rating_packet.py --outputs_dir outputs_full_2026-02-17 --rater_ids dpt_01,dpt_02`
 2. `python scripts/export_rating_packet_pdf.py --outputs_dir outputs_full_2026-02-17 --pdf_path outputs_full_2026-02-17/rating_packet/rating_packet.pdf`
 3. `python scripts/analyze_ratings.py --ratings outputs_full_2026-02-17/rating_packet/ratings_dpt_01.csv outputs_full_2026-02-17/rating_packet/ratings_dpt_02.csv --key outputs_full_2026-02-17/rating_packet/key_hidden.json`
+
+## Update - 2026-02-17 (Gitignore Best-Practice Hardening)
+- Current branch/working state:
+- Branch: `main`
+- Working state: updated `.gitignore`, `docs/project_status.md`, `docs/decisions.md`, and this handoff file; many unrelated generated output files were already modified before this change.
+- Unresolved assumptions:
+- Team intends to keep key run artifacts versioned, while excluding newly generated caches and local image assets by default.
+- Existing tracked generated cache files will be cleaned in a separate intentional pass if needed.
+- No required docs/source image assets live under `inputs/images/`.
+
+Exact next command(s):
+1. `git status --short`
+2. `git add .gitignore docs/project_status.md docs/decisions.md docs/handoff.md`
+3. `git commit -m "Harden gitignore for first GitHub push"`
+4. `git push`

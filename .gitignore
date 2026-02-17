@@ -1,35 +1,70 @@
-# ---- venv / conda ----
+# ---- Secrets & local environment ----
 .env
+.env.*
+!.env.example
+.envrc
+
+# ---- Python / Conda ----
 .venv/
+venv/
 env/
 *.conda
 *.egg-info/
 __pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.hypothesis/
+.coverage
+.coverage.*
+htmlcov/
 
-# VS Code settings & misc IDE junk
+# ---- Build outputs ----
+build/
+dist/
+pip-wheel-metadata/
+
+# ---- IDE settings ----
 .vscode/
-ipynb_checkpoints/
+.idea/
 *.code-workspace
+.ipynb_checkpoints/
 
-# OS cruft
+# ---- OS cruft ----
 .DS_Store
 Thumbs.db
 
-# Data & artefacts
-# comment these out if you DO want to version-control them
+# ---- Logs / transient runtime files ----
+*.log
+logs/
+runs/
+tmp/
+.cache/
+
+# ---- Data and artifacts (non-source) ----
 segmented-images/
 data/
 data_readability/
 hyper-kvasir-segmentation.zip
-*.png
-*.jpg
-*.jpeg
 *.npz
-logs/
-runs/
 
-# secrets
-.envrc
-.env.*
+# Raw/source and generated image assets are large and kept local by default.
+inputs/images/*
+!inputs/images/.gitkeep
+outputs/**/*.png
+outputs/**/*.jpg
+outputs/**/*.jpeg
+outputs_smoke/**/*.png
+outputs_smoke/**/*.jpg
+outputs_smoke/**/*.jpeg
+outputs_full_*/**/*.png
+outputs_full_*/**/*.jpg
+outputs_full_*/**/*.jpeg
 
-!.env.example
+# Model/upload caches are reproducible derivations and can be regenerated.
+outputs/**/_model_cache/
+outputs/**/_grounding_upload_cache.json
+outputs_smoke/**/_model_cache/
+outputs_smoke/_grounding_upload_cache.json
+outputs_full_*/**/_model_cache/
+outputs_full_*/_grounding_upload_cache.json

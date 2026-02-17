@@ -167,3 +167,10 @@
 - Context: Study operations need consistent machine-readable entries and support for two or more raters without manual schema edits.
 - Decision: Add `rater_id` to rating sheets, generate per-rater templates via `--rater_ids`, enforce explicit coding instructions (`A/B/TIE/NA`, `Y/N/NA`, `1-5/NA`), and allow `analyze_ratings.py` to ingest multiple rating CSV files in one run.
 - Consequences: Cleaner multi-rater workflows and easier analysis; raters must follow strict value coding to avoid ambiguous entries.
+
+## ADR-0025 - Scope image ignores and ignore regenerated runtime caches
+- Date: 2026-02-17
+- Status: Accepted
+- Context: First-time GitHub push prep exposed broad `*.png/*.jpg/*.jpeg` ignore rules that could suppress legitimate source/doc assets, while generated cache files were still noisy across runs.
+- Decision: Refactor `.gitignore` to use scoped image ignores (`inputs/images/` and generated output trees), add standard Python/tooling cache ignores, and ignore regenerated model/upload cache paths under outputs.
+- Consequences: Safer default tracking behavior for non-generated assets and less commit noise from reruns; previously tracked generated files remain tracked until explicitly removed with `git rm --cached`.
